@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Cafe - Table Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ Hidden Cafe</h1>
+        <p>Good Coffee. Better Moments.</p>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to Hidden Cafe</h2>
+            <p>
+                A cozy place to relax, enjoy delicious coffee,
+                and create memorable moments.
+            </p>
+
+            <button onclick="showReservation()">
+                Reserve a Table
+            </button>
+        </section>
+
+        <section id="reservation">
+            <h2>Table Reservation</h2>
+            <p>Fill out the form below to reserve your table.</p>
+
+            <form id="reservationForm">
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname"
+                    name="fullname" placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                    name="email" placeholder="Enter your email" required>
+
+                <label for="contact">Contact Number:</label>
+                <input type="tel" id="contact"
+                    name="contact" placeholder="Enter your number" required>
+
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date"
+                    name="date" required>
+
+                <label for="time">Reservation Time:</label>
+                <select id="time" name="time" required>
+                    <option value="">Select a time</option>
+                    <option value="10:00 AM">10:00 AM</option>
+                    <option value="11:00 AM">11:00 AM</option>
+                    <option value="12:00 PM">12:00 PM</option>
+                    <option value="1:00 PM">1:00 PM</option>
+                    <option value="2:00 PM">2:00 PM</option>
+                    <option value="3:00 PM">3:00 PM</option>
+                    <option value="4:00 PM">4:00 PM</option>
+                    <option value="5:00 PM">5:00 PM</option>
+                    <option value="6:00 PM">6:00 PM</option>
+                    <option value="7:00 PM">7:00 PM</option>
+                </select>
+
+                <label for="guests">Number of Guests:</label>
+                <select id="guests" name="guests" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                </select>
+
+                <label for="requests">Special Requests (Optional):</label>
+                <textarea id="requests" name="requests"
+                    placeholder="Any special requests?"></textarea>
+
+                <button type="submit">Confirm Reservation</button>
+
+            </form>
+
+            <div id="message"></div>
+
+            <div id="confirmation"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hidden Cafe. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
