@@ -10,7 +10,7 @@ const localToday = new Date(
     today.getTime() - today.getTimezoneOffset() * 60000
 ).toISOString().split("T")[0];
 
-reservationDate.min = localToday;
+
 
 // SHOW RESERVATION FORM
 function showReservation() {
@@ -75,7 +75,7 @@ reservationForm.addEventListener("submit", function(event) {
     // CLEAR FORM AFTER SUCCESSFUL SUBMISSION
     reservationForm.reset();
 
-    // KEEP PAST DATES DISABLED
-    reservationDate.min = localToday;
+    
+  
 
 });
